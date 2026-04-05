@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#203a43" id="metaThemeColor">
+  <title>Weather</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-default">
+  <canvas id="bgCanvas"></canvas>
+
+  <div class="app">
+    <div class="card">
+
+      <!-- Search -->
+      <div class="search-row">
+        <div class="input-wrap">
+          <input id="searchInput" class="search-input" type="text"
+                 autocomplete="off" spellcheck="false" placeholder="Search city…">
+          <ul id="suggestions" class="suggestions" aria-label="City suggestions"></ul>
+        </div>
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+        </button>
+        <button class="icon-btn" id="geoBtn" aria-label="Use my location">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/><circle cx="12" cy="12" r="7"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Quick cities -->
+      <div id="quickCities" class="quick-cities"></div>
+
+      <!-- Recent searches -->
+      <div id="recentCities" class="recent-wrap"></div>
+
+      <!-- Unit toggle + mode toggle -->
+      <div class="unit-row">
+        <button class="icon-btn mode-btn" id="modeBtn" aria-label="Toggle dark/light mode"></button>
+        <button class="unit-btn active" id="btnC">°C</button>
+        <button class="unit-btn" id="btnF">°F</button>
+      </div>
+
+      <!-- Weather output -->
+      <div id="output"></div>
+
+    </div>
+  </div>
+
+  <p class="credit">Powered by Open-Meteo &middot; free &amp; open-source weather API</p>
+
+  <script src="app.js"></script>
+</body>
+</html>
