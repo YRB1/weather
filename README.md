@@ -1,59 +1,25 @@
-# 🌦️ Weather App
+# Weather App
 
-A modern and responsive weather application built using **HTML, CSS, and vanilla JavaScript**.
-This app allows users to search for any city and view real-time weather data in a clean and user-friendly interface.
+A simple and responsive weather application built using **HTML, CSS, and vanilla JavaScript**.  
+Users can search for a city and get real-time weather information including temperature, humidity, wind speed, and pressure.
 
-## 🚀 Features
+## Live Demo
 
-* 🌍 Search weather by city name
-* 🌡️ Real-time temperature and conditions
-* 💨 Wind speed, humidity, and pressure
-* 📅 Forecast display
-* 📱 Fully responsive design
-* ⚡ Fast and lightweight
+[Try the Weather App](https://yrb1.github.io/weather/)
 
-## 🛠️ Tech Stack
+## Features
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla JS)
-* Weather API (e.g. OpenWeatherMap)
+- Search weather by city name  
+- Display temperature, humidity, wind speed, and pressure  
+- Responsive layout for mobile, tablet, and desktop  
+- Clean and minimalistic user interface  
 
-## 📸 Screenshots
+## Tech Stack
 
-<!-- Add your screenshots here -->
+- HTML5  
+- CSS3  
+- JavaScript (Vanilla JS)  
 
-![App Screenshot](./screenshots/weather.png)
+## Project Structure
 
-## 🔗 Live Demo
-
-👉 [View Live](https://your-live-link.com)
-
-## ⚙️ Installation
-
-```bash id="wthr01"
-git clone https://github.com/yourusername/weather-app.git
-cd weather-app
-open index.html
-```
-
-## 📚 What I Learned
-
-* Fetching data from APIs
-* Working with asynchronous JavaScript (fetch / async-await)
-* Handling user input and errors
-* Updating the UI dynamically
-
-## 🧠 Future Improvements
-
-* Auto-detect user location (geolocation)
-* Hourly forecast
-* Weather icons & animations
-* Dark mode toggle
-* Save favourite cities
-
-## 👤 Author
-
-**Benjamin Mukuza**
-GitHub: https://github.com/yourusername
 
